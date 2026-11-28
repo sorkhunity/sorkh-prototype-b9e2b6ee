@@ -1,4 +1,4 @@
-# سلام
+# Nova AI Education
 
 Built with Sorkh.app Make.
 
